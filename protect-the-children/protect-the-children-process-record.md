@@ -1356,6 +1356,6 @@ These are the changes between draft one, the conversation, and the essay as it s
 
 ## Status
 
-Not yet published. The essay is final on the paste page, about 2,600 words, with the title "Protect the Children" and the subtitle "A lot of people say it. Here's what I mean by it." Gage posts it himself on Substack under his own name. The header image is his, made from a prompt the machine wrote: a plush bunny on a closed school laptop in a dark room, both saying "Let's be best friends."
+Published November 17, 2026, at https://gagecasswoodle.substack.com/p/protect-the-children, under Gage's own name, with the title "Protect the Children" and the subtitle "A lot of people say it. Here's what I mean by it." The header image is his, made from a prompt the machine wrote: a plush bunny on a closed school laptop in a dark room, both saying "Let's be best friends."
 
-This record was drafted the same morning and is pushed only on Gage's word. Anchoring on Hedera is his to run.
+This record was pushed before the essay went live. This status was updated to published on December 9, 2026, from the live post.
