@@ -418,4 +418,4 @@ Not reproduced in full. Draft two grew to about 4,300 words across this chat; ev
 
 ## Status
 
-Published November 30, 2026, at https://gagecasswoodle.substack.com/p/the-window. Built November 29, 2026, from the chat and the doc's final state; Gage made a few small word edits directly in Substack before posting, which are not in this record. Not yet anchored on Hedera.
+Published November 30, 2026, at https://gagecasswoodle.substack.com/p/the-window. Built November 29, 2026, from the chat and the doc's final state; Gage made a few small word edits directly in Substack before posting, which are not in this record. Anchored on Hedera on December 9, 2026, as message #17 on topic 0.0.10897644, at commit abc7b7c. This sentence was added after the anchor, so the live file differs from the anchored one by this sentence.

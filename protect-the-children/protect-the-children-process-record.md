@@ -1358,4 +1358,4 @@ These are the changes between draft one, the conversation, and the essay as it s
 
 Published November 17, 2026, at https://gagecasswoodle.substack.com/p/protect-the-children, under Gage's own name, with the title "Protect the Children" and the subtitle "A lot of people say it. Here's what I mean by it." The header image is his, made from a prompt the machine wrote: a plush bunny on a closed school laptop in a dark room, both saying "Let's be best friends."
 
-This record was pushed before the essay went live. This status was updated to published on December 9, 2026, from the live post.
+This record was pushed before the essay went live. This status was updated to published on December 9, 2026, from the live post. Anchored on Hedera on December 9, 2026, as message #15 on topic 0.0.10897644, at commit 2473fa7. This sentence was added after the anchor, so the live file differs from the anchored one by this sentence.

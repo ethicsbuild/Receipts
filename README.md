@@ -77,6 +77,9 @@ Topic [0.0.10897644](https://hashscan.io/mainnet/topic/0.0.10897644), "Proof of 
 | The Janky Cart | [#12](https://hashscan.io/mainnet/topic/0.0.10897644) | 2026-11-08 11:24:42 | commit c6b4544 |
 | Privacy Is a Fantasy | [#13](https://hashscan.io/mainnet/topic/0.0.10897644) | 2026-11-12 06:49:52 | commit 9bd5e1a |
 | Learner's Permit | [#14](https://hashscan.io/mainnet/topic/0.0.10897644) | 2026-12-09 07:08:14 | commit 0578241 |
+| Protect the Children | [#15](https://hashscan.io/mainnet/topic/0.0.10897644) | 2026-12-09 07:12:59 | commit 2473fa7 |
+| If I Told You the Best Movie I've Ever Seen Has No Dialogue, You'd Laugh at Me | [#16](https://hashscan.io/mainnet/topic/0.0.10897644) | 2026-12-09 07:13:54 | commit 7dcc750 |
+| The Window | [#17](https://hashscan.io/mainnet/topic/0.0.10897644) | 2026-12-09 07:15:46 | commit abc7b7c |
 
 Messages #2, #4, #5 and #6 are duplicates, each one byte for byte identical to the record before it: #2 duplicates #1, and #4, #5 and #6 duplicate #3. They were posted when a script was re-run before the first post had shown up on the network. They change nothing, and #1, #3, #7, #8 and #9 are the anchors. The three duplicates of #3 were found on October 29, 2026, while the next record was being anchored. Until then this README and the A Drone With Hands process record both said one message went up that day. That was wrong, and this paragraph is the correction.
 
@@ -124,6 +127,21 @@ For Learner's Permit, at commit 0578241:
 
 - learners-permit/learners-permit-process-record.md: 30da852ac009a6672a7a1babc3742824284cd1a7721361debc0f9b930517c5a6
 - published/learners-permit-process-record.html: 0855579c624ac937c496785f8e8a13d0bd69fb10fb0078ef09ded36cd55055af
+
+For Protect the Children, at commit 2473fa7:
+
+- protect-the-children/protect-the-children-process-record.md: b69b45435a5435d58ce5299de0815ff613005bf700ab7b744c809ef0fae3f874
+- published/protect-the-children-process-record.html: 052c5ffb5518864edcd4904a2655e8b0fb2567d7b8f7ced93ea43fbe4541d851
+
+For If I Told You the Best Movie I've Ever Seen Has No Dialogue, You'd Laugh at Me, at commit 7dcc750:
+
+- best-movie-no-dialogue/best-movie-no-dialogue-process-record.md: ef7ed2705741317d672bbd1d022d4b346a2b9fcb749c3dbaaee9c4a992fdb000
+- published/best-movie-no-dialogue-process-record.html: 3ef639bf676cfe79f505c0e0c105d96cfae2acbf5dc5502f8599ce95864afacc
+
+For The Window, at commit abc7b7c:
+
+- the-window/the-window-process-record.md: b28c57d55dd3301338dccc9161930fd7aadad20ea42aef52da21ff2db237e1be
+- published/the-window-process-record.html: f294ed57d902fd2bc058dc1aef609dd83e510dea3f011b73876629c9f8f15a22
 
 ### Records that are not pieces
 
