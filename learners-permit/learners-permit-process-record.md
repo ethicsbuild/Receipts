@@ -284,4 +284,4 @@ Draft two came from Gage's testimonial (turn 7), his brief (turn 8) and turn 9: 
 
 ## Status
 
-Published December 9, 2026, at https://gagecasswoodle.substack.com/p/learners-permit-fcc. It went out twice a few minutes apart; Gage deleted the first copy. Built December 8, 2026, from the chat and the paste page's final state. Not yet anchored on Hedera.
+Published December 9, 2026, at https://gagecasswoodle.substack.com/p/learners-permit-fcc. It went out twice a few minutes apart; Gage deleted the first copy. Built December 8, 2026, from the chat and the paste page's final state. Anchored on Hedera on December 9, 2026, as message #14 on topic 0.0.10897644, at commit 0578241. This sentence was added after the anchor, so the live file differs from the anchored one by this sentence.
